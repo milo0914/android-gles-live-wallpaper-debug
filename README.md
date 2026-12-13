@@ -25,6 +25,13 @@ ColorOS 安裝繞道與電池白名單處方。
 
 完整版不含 RippleLiveWallpaper 完整 app 原始碼、APK 或圖片／音訊素材——它是除錯方法論，不是 app 本身。授權為個人、不可轉讓，不可轉發或轉售。
 
+## 想要 app 本身？Ripple Live Wallpaper（$9.50，一次性）
+
+不想自己編譯的話，完整 app 直接買：Modern／Classic 雙漣漪模式、觸摸漣漪、雨效、魚群、通知漣漪，附快速上手指南。已在 Samsung Galaxy S25／S25 Ultra（Remote Test Lab）實測。
+
+- Gumroad：https://hemohuang.gumroad.com/l/ripple-live-wallpaper
+- Demo 影片：https://www.youtube.com/watch?v=rd2ifkCdWN0
+
 ## 內容
 
 | 檔案 | 說明 |
